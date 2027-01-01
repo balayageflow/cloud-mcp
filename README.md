@@ -41,7 +41,7 @@ Why? The `agy` CLI only runs on local PCs, and Antigravity Cloud's default remot
 ## 🚀 Quick Install (30 Seconds)
 
 1. Connect **Google Drive** (`gdrive`) in your Antigravity **Plugins**.
-2. **[👉 Click here to download `cloud-mcp.zip`](https://github.com/balayageflow/cloud-mcp/releases/latest/download/cloud-mcp.zip)**
+2. **[👉 Click here to download `cloud-mcp.zip`](https://github.com/balayageflow/cloud-mcp/raw/main/cloud-mcp.zip)**
 3. Upload `cloud-mcp.zip` into any Antigravity Cloud chat and reply **`Install it as a skill`**.
 
 Done! `cloud-mcp` is now permanently installed in your Antigravity account.
